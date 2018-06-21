@@ -7,3 +7,4 @@
 ## [四、python函数](https://github.com/skriser/pythonlearn/wiki/%E5%9B%9B%E3%80%81python%E5%87%BD%E6%95%B0)
 ## [五、python面向对象](https://github.com/skriser/pythonlearn/wiki/%E4%BA%94%E3%80%81python%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1)
 ## [六、python数据库](https://github.com/skriser/pythonlearn/wiki/%E5%85%AD%E3%80%81mysql%E6%95%B0%E6%8D%AE%E5%BA%93)
+## [七、MongoDB数据库](https://github.com/skriser/pythonlearn/wiki/%E4%B8%83%E3%80%81MongoDB%E6%95%B0%E6%8D%AE%E5%BA%93)
